@@ -1,0 +1,14 @@
+# Tep sinh ra khi bien dich / dong goi
+out/
+build/
+*.class
+*.war
+# Thu vien tai ve (xem README goc)
+lib/*.jar
+# IDE
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.DS_Store
