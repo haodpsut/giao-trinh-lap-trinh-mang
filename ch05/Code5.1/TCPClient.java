@@ -9,7 +9,7 @@ import java.net.Socket;
 public class TCPClient {
 
 	public static void main(String[] args) {
-		//@clA
+//@clA
 		String host = args.length > 0 ? args[0] : "localhost";
 		int port = args.length > 1 ? Integer.parseInt(args[1]) : 5000;
 		int solan = args.length > 2 ? Integer.parseInt(args[2]) : 100;
@@ -23,7 +23,7 @@ public class TCPClient {
 		} catch (Exception e) {
 
 		}
-		//@clB
+//@clB
 	}
 
 }

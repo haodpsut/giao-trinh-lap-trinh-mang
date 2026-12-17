@@ -14,7 +14,7 @@ public class FileTCPClientSua {
 		String host = args.length > 0 ? args[0] : "localhost";
 		int port = args.length > 1 ? Integer.parseInt(args[1]) : 5000;
 		String file = args.length > 2 ? args[2] : "out.mp4";
-		//@csA
+//@csA
 		try (Socket soc = new Socket(host, port);
 				InputStream is = soc.getInputStream();
 				OutputStream os = new FileOutputStream(file)) {
@@ -26,6 +26,6 @@ public class FileTCPClientSua {
 		} catch (IOException e) {
 			System.err.println("Nhan tep loi: " + e);
 		}
-		//@csB
+//@csB
 	}
 }

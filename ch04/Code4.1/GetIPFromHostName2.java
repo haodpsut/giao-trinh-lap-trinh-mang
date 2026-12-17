@@ -8,7 +8,7 @@ import java.net.UnknownHostException;
 // địa chỉ, và KHÔNG nuốt ngoại lệ như catch rỗng của bản trên lớp.
 public class GetIPFromHostName2 {
 
-	//@suaA
+//@suaA
 	public static void main(String[] args) {
 		if (args.length == 0) {
 			args = new String[] { "yahoo.com" };
@@ -33,5 +33,5 @@ public class GetIPFromHostName2 {
 			}
 		}
 	}
-	//@suaB
+//@suaB
 }

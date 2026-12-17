@@ -44,7 +44,7 @@ class Xuly extends Thread {
 		}catch(Exception e) {}
 	}
 
-	//@svA
+//@svA
 	public void run() {
 		try {
 			while (true) {
@@ -71,5 +71,5 @@ class Xuly extends Thread {
 		} catch (Exception e) {
 		}
 	}
-	//@svB
+//@svB
 }

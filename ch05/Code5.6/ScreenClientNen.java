@@ -40,7 +40,7 @@ public class ScreenClientNen extends JFrame implements Runnable {
 		this.setVisible(true);
 	}
 
-	//@ghepA
+//@ghepA
 	// ve cac o trong goi tin len tam anh; tra ve so o da ve
 	static int ghepKhung(BufferedImage tam, byte[] goi) throws IOException {
 		DataInputStream d = new DataInputStream(new ByteArrayInputStream(goi));
@@ -56,7 +56,7 @@ public class ScreenClientNen extends JFrame implements Runnable {
 		g.dispose();
 		return soO;
 	}
-	//@ghepB
+//@ghepB
 
 	public void run() {
 		try {

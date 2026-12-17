@@ -33,7 +33,7 @@ public class P2Sua extends JFrame implements Runnable {
 		new Thread(this, "P2-doc-pipe").start();
 	}
 
-	//@suaA
+//@suaA
 	public void run() {
 		try (DataInputStream dis = new DataInputStream(pis)) {
 			while (true) {
@@ -47,5 +47,5 @@ public class P2Sua extends JFrame implements Runnable {
 			SwingUtilities.invokeLater(() -> l.setText("Loi pipe: " + loi));
 		}
 	}
-	//@suaB
+//@suaB
 }

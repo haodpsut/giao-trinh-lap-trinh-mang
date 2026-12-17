@@ -25,7 +25,7 @@ public class KiemSQL {
 		if (!ok) dat = false;
 	}
 
-	//@noiA
+//@noiA
 	// y nguyen cach noi chuoi cua slide (case 1 va case 3)
 	static String themSlide(int id, String name, int math, int phys, int chem) {
 		int avr = (math + phys + chem) / 3;
@@ -39,7 +39,7 @@ public class KiemSQL {
 				+ ",Phys=" + phys + ",Chem=" + chem + ",Aver=" + avr
 				+ " where ID=" + id;
 	}
-	//@noiB
+//@noiB
 
 	static String tex(String s) {   // thoat ky tu dac biet, cho phep ngat sau dau phay
 		return s.replace("\\", "\\textbackslash{}").replace("#", "\\#")
@@ -77,12 +77,12 @@ public class KiemSQL {
 		bang.append(String.format(hang, "sửa, tên có chủ ý", tex("X\",Aver=10#"),
 				tex(s2), "phần sau \\# là chú thích: sửa MỌI hàng, Aver = 10"));
 
-		//@prepA
+//@prepA
 		// PreparedStatement: cau lenh CO DINH, du lieu di rieng qua setXxx
 		int dauHoi = dem(StudentDAO.SQL_THEM, '?') + dem(StudentDAO.SQL_SUA, '?');
 		boolean coDinh = !StudentDAO.SQL_THEM.contains("An")
 				&& !StudentDAO.SQL_SUA.contains("#");
-		//@prepB
+//@prepB
 		kiem("PreparedStatement: 6 + 6 dau ? va khong chua du lieu",
 				dauHoi == 12 && coDinh);
 		bang.append(String.format(hang, "thêm, câu lệnh chuẩn bị",

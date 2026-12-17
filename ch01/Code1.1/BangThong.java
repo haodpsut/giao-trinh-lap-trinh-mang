@@ -24,7 +24,7 @@ public class BangThong {
     static final long MB_THAP_PHAN = 1_000_000L;
     static final long MB_NHI_PHAN = 1L << 20;
 
-    //@giaiA
+//@giaiA
     // lam tron xuong, chiu sai so dau phay dong (7.4999999 van la 7)
     static long sanXuong(double x) {
         return (long) Math.floor(x + 1e-9);
@@ -59,7 +59,7 @@ public class BangThong {
     static long luotPhatLuong(long cungLuc, double phut) {
         return cungLuc * sanXuong(GIAY_MOT_NGAY / (phut * 60));
     }
-    //@giaiB
+//@giaiB
 
     /** Ket qua cua mot quy uoc MB. */
     static final class KetQua {

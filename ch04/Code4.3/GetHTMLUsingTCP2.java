@@ -42,7 +42,7 @@ public class GetHTMLUsingTCP2 {
 		return ra.toByteArray();
 	}
 
-	//@guiA
+//@guiA
 	public static String layHTML(String host, int port, String path)
 			throws IOException {
 		for (int lan = 0; lan < 5; lan++) { // tối đa 5 lần chuyển hướng
@@ -60,8 +60,8 @@ public class GetHTMLUsingTCP2 {
 				OutputStream out = s.getOutputStream();
 				out.write(req.getBytes(StandardCharsets.US_ASCII));
 				out.flush();
-				//@guiB
-				//@docA
+//@guiB
+//@docA
 				InputStream in = new BufferedInputStream(s.getInputStream());
 				String trangThai = docDong(in); // "HTTP/1.1 200 OK"
 				int ma = Integer.parseInt(trangThai.split(" ")[1]);
@@ -95,7 +95,7 @@ public class GetHTMLUsingTCP2 {
 					than = in.readAllBytes(); // đọc tới khi server đóng
 				}
 				return new String(than, bangMa(h.get("content-type")));
-				//@docB
+//@docB
 			}
 		}
 		throw new IOException("chuyển hướng quá 5 lần");

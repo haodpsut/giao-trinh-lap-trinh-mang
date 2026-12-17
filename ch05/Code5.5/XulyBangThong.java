@@ -11,12 +11,12 @@ import java.util.List;
 import java.util.function.Supplier;
 
 class XulyBangThong extends Thread {
-	//@mucA
+//@mucA
 	// cac MUC, tu tot nhat (0) toi tiet kiem nhat (4)
 	static final double[] TI_LE = {1.0, 0.75, 0.5, 0.375, 0.25};
 	static final float[] CHAT_LUONG = {0.75f, 0.7f, 0.6f, 0.5f, 0.4f};
 	static final double ALPHA = 0.3;      // trong so mau moi khi lam tron B
-	//@mucB
+//@mucB
 	final Socket soc;
 	final Supplier<BufferedImage> nguon;
 	final int fps, soKhung;               // soKhung = 0: chay mai
@@ -39,7 +39,7 @@ class XulyBangThong extends Thread {
 
 	public void run() {
 		try (soc) {
-			//@guiA
+//@guiA
 			int muc = 0;
 			double bUoc = 0;                                   // bit/s
 			for (int k = 0; soKhung == 0 || k < soKhung; k++) {
@@ -61,7 +61,7 @@ class XulyBangThong extends Thread {
 				long conLai = 1_000_000_000L / fps - (System.nanoTime() - tKhung);
 				if (conLai > 0) Thread.sleep(conLai / 1_000_000);  // giu <= fps
 			}
-			//@guiB
+//@guiB
 		} catch (IOException | InterruptedException e) {
 			// client dong cua so: ket thuc luong
 		}

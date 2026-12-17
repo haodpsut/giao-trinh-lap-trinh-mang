@@ -35,7 +35,7 @@ public class PipeDo {
 		if (!ok) dat = false;
 	}
 
-	//@haiA
+//@haiA
 	// Phep do 1: P1, P2 cua Code 3.1 (ban lop) bo giao dien; hai LUONG, mot JVM
 	static List<String> guiNhan(int n, long[] pid) throws Exception {
 		PipedOutputStream pos = new PipedOutputStream();
@@ -65,7 +65,7 @@ public class PipeDo {
 		p1.join(); p2.join();
 		return nhan;
 	}
-	//@haiB
+//@haiB
 
 	static int soByteUTF(String s) throws IOException {
 		ByteArrayOutputStream b = new ByteArrayOutputStream();
@@ -108,7 +108,7 @@ public class PipeDo {
 		return new int[] {truocChan, trongPipe, biChan ? 1 : 0, doc, p1.isAlive() ? 0 : 1};
 	}
 
-	//@vongA
+//@vongA
 	// Phep do 4: luong ghi da ket thuc. Vong doc y nhu P2.run() cua Code 3.1 (ban lop)
 	// (moi vong tao DataInputStream, catch rong), them co 'dung' de do.
 	static volatile boolean dung = false;
@@ -147,7 +147,7 @@ public class PipeDo {
 		p2.join();
 		return new int[] {soTin.get(), soLoi.get()};
 	}
-	//@vongB
+//@vongB
 
 	public static void main(String[] args) throws Exception {
 		boolean tex = args.length > 0 && args[0].equals("--tex");

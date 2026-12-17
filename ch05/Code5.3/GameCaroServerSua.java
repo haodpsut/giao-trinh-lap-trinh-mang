@@ -39,7 +39,7 @@ public class GameCaroServerSua {
 		}
 	}
 
-	//@nuocA
+//@nuocA
 	// tra ve thong diep can gui cho MOI client, hoac null neu nuoc bi tu choi
 	static synchronized String xuLyNuoc(XulyCaroSua ai, int ix, int iy) {
 		int nguoi = clients.indexOf(ai);               // 0 = X, 1 = O
@@ -53,7 +53,7 @@ public class GameCaroServerSua {
 		if (LuatCaro.thang(ban, ix, iy)) nguoiThang = nguoi;
 		return ix + "," + iy;
 	}
-	//@nuocB
+//@nuocB
 
 	static synchronized void guiTatCa(String tn) {
 		for (XulyCaroSua x : clients) {

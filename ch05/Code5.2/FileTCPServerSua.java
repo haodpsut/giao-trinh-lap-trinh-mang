@@ -34,7 +34,7 @@ public class FileTCPServerSua {
 }
 
 class XulyFileSua extends Thread {
-	//@xsA
+//@xsA
 	static byte[] data = null;                     // DUNG CHUNG moi luong
 	final Socket soc;
 
@@ -57,5 +57,5 @@ class XulyFileSua extends Thread {
 			System.err.println("Gui tep loi: " + e);
 		}
 	}                                              // dong soc = het tep
-	//@xsB
+//@xsB
 }

@@ -2,7 +2,7 @@ package Buoi07;
 
 // Code 5.4: hai cach ghi DO DAI khung anh vao dong byte TCP.
 public class KhungDoDai {
-	//@dodaiA
+//@dodaiA
 	// Code 5.4 goc: 3 byte, moi byte mot "chu so" co so 100 (a + 100b + 10000c)
 	static int[] ghiCoSo100(int len) {
 		int a = len % 100;
@@ -21,5 +21,5 @@ public class KhungDoDai {
 		return new int[] {(len >>> 24) & 0xFF, (len >>> 16) & 0xFF,
 				(len >>> 8) & 0xFF, len & 0xFF};
 	}
-	//@dodaiB
+//@dodaiB
 }

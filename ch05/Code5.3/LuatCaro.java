@@ -4,7 +4,7 @@ package Buoi04;
 // Ban co n x n luu trong mang int: 0 = trong, 1 = X (nguoi thu nhat), 2 = O.
 // Thang: 5 quan lien tiep theo hang, cot hoac mot trong hai duong cheo.
 public class LuatCaro {
-	//@luatA
+//@luatA
 	static final int[][] HUONG = {{1, 0}, {0, 1}, {1, 1}, {1, -1}};
 
 	// dem so quan cung mau lien tiep tu (x, y) theo (dx, dy), khong tinh o goc
@@ -29,5 +29,5 @@ public class LuatCaro {
 		}
 		return false;
 	}
-	//@luatB
+//@luatB
 }

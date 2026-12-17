@@ -39,7 +39,7 @@ public class StudentDAO {
 		return ten;
 	}
 
-	//@timA
+//@timA
 	// cung dang voi SearchDAO.getInfoList(key) cua Code 7.3
 	public static List<Student> getStudentList(String key) throws SQLException {
 		List<Student> ds = new ArrayList<Student>();
@@ -61,9 +61,9 @@ public class StudentDAO {
 		}                                  // dong rs, ps, conn theo thu tu nguoc
 		return ds;
 	}
-	//@timB
+//@timB
 
-	//@themA
+//@themA
 	public static int insert(Student s) throws SQLException {
 		try (Connection conn = KetNoiCSDL.getConnection();
 				PreparedStatement ps = conn.prepareStatement(SQL_THEM)) {
@@ -77,7 +77,7 @@ public class StudentDAO {
 			return ps.executeUpdate();         // so hang bi anh huong
 		}
 	}
-	//@themB
+//@themB
 
 	public static int update(Student s) throws SQLException {
 		try (Connection conn = KetNoiCSDL.getConnection();

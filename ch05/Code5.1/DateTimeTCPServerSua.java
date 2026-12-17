@@ -17,7 +17,7 @@ public class DateTimeTCPServerSua {
 	public static void main(String[] args) {
 		int port = args.length > 0 ? Integer.parseInt(args[0]) : 5000;
 		int tre = args.length > 1 ? Integer.parseInt(args[1]) : 0;
-		//@suaA
+//@suaA
 		try (ServerSocket server = new ServerSocket(port)) {
 			System.out.println("Server cho tai cong " + port);
 			while (true) {
@@ -30,7 +30,7 @@ public class DateTimeTCPServerSua {
 		} catch (IOException e) {                           // khong mo duoc cong
 			System.err.println("Khong mo duoc cong " + port + ": " + e);
 		}
-		//@suaB
+//@suaB
 	}
 
 	static void phucVu(Socket soc, int tre) throws IOException {

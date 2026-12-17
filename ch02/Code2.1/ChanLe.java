@@ -29,7 +29,7 @@ import java.util.zip.CRC32;
  */
 public class ChanLe {
 
-    //@bitA
+//@bitA
     // bit chan le theo quy luat SO CHAN: lam tong so bit 1 thanh chan
     static int bitChan(int duLieu) {
         return Integer.bitCount(duLieu) % 2;
@@ -49,7 +49,7 @@ public class ChanLe {
     static boolean kiemBitChan(int tu8) {
         return Integer.bitCount(tu8) % 2 == 0;
     }
-    //@bitB
+//@bitB
 
     // mat na cac hang le: bit i bat khi hang i co so bit 1 le
     static int hangLe(long k, int r, int c) {
@@ -78,7 +78,7 @@ public class ChanLe {
         return m;
     }
 
-    //@khoiA
+//@khoiA
     // Khoi r hang x c cot TINH CA hang, cot chan le; o (i, j) la bit i*c+j.
     // Du lieu (r-1) x (c-1) bit; bit du lieu (i, j) la bit i*(c-1)+j.
     static long taoKhoi(long duLieu, int r, int c) {
@@ -117,9 +117,9 @@ public class ChanLe {
         }
         return KHONG_SUA_DUOC;                // phat hien, khong sua
     }
-    //@khoiB
+//@khoiB
 
-    //@vetA
+//@vetA
     // VET CAN: duyet moi mau loi e tren khoi r x c (2^(r*c) mau).
     // Kiem tra tuyen tinh: khoi k ^ e qua kiem khi va chi khi e qua kiem,
     // nen chi can dem cac mau e ma kiemKhoi(e) dung.
@@ -143,7 +143,7 @@ public class ChanLe {
         }
         return new long[] {lot, nhoNhat, bon};
     }
-    //@vetB
+//@vetB
 
     // phan bo trong so cua cac mau lot qua khoi r x c: a[w] = so mau
     // khac khong, co w bit, ma kiemKhoi khong thay; duyet 2^((r-1)(c-1)) khoi

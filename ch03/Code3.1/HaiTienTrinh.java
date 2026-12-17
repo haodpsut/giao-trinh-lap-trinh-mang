@@ -21,7 +21,7 @@ public class HaiTienTrinh {
 			return;
 		}
 		int n = args.length > 0 ? Integer.parseInt(args[0]) : 3;
-		//@chaA
+//@chaA
 		String java = ProcessHandle.current().info().command().orElse("java");
 		ProcessBuilder pb = new ProcessBuilder(java, "-cp",
 				System.getProperty("java.class.path"),
@@ -44,14 +44,14 @@ public class HaiTienTrinh {
 			}
 		}                                  // dong stdin: con doc gap EOF
 		int ma = p.waitFor();
-		//@chaB
+//@chaB
 		boolean ok = cha != p.pid() && dung == n && ma == 0;
 		System.out.println("kiem hai tien trinh, hai PID, " + n + " tin: "
 				+ (ok ? "DAT" : "HONG"));
 		if (!ok) System.exit(1);
 	}
 
-	//@conA
+//@conA
 	static void con() throws IOException {
 		DataInputStream dis = new DataInputStream(System.in);
 		DataOutputStream dos = new DataOutputStream(System.out);
@@ -65,5 +65,5 @@ public class HaiTienTrinh {
 		} catch (EOFException e) {                 // cha da dong pipe
 		}
 	}
-	//@conB
+//@conB
 }

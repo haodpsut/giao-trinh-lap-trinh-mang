@@ -13,7 +13,7 @@ import java.util.Collections;
 //   --an: ẩn tên máy, thay địa chỉ bằng dấu * (khi chụp màn hình nộp bài)
 public class GetLocalIPAddresses {
 
-	//@loaiA
+//@loaiA
 	// Xếp một địa chỉ vào một loại, theo các dải dành riêng
 	public static String loai(InetAddress a) {
 		String ban = (a instanceof Inet4Address) ? "IPv4" : "IPv6";
@@ -22,14 +22,14 @@ public class GetLocalIPAddresses {
 		if (a.isSiteLocalAddress()) return ban + " riêng (LAN)";
 		return ban + " toàn cục";
 	}
-	//@loaiB
+//@loaiB
 
 	static String in(InetAddress a, boolean an) {
 		String s = a.getHostAddress();
 		return an ? s.replaceAll("[0-9a-fA-F]", "*") : s;
 	}
 
-	//@chinhA
+//@chinhA
 	public static void main(String[] args) throws SocketException {
 		boolean an = args.length > 0 && args[0].equals("--an");
 		// B. IP của localhost: tên máy và một địa chỉ "đại diện"
@@ -60,5 +60,5 @@ public class GetLocalIPAddresses {
 		System.out.println("Tổng: " + nGd + " giao diện, " + nDc
 				+ " địa chỉ IP");
 	}
-	//@chinhB
+//@chinhB
 }

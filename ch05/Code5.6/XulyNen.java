@@ -27,7 +27,7 @@ class XulyNen extends Thread {
 		this.soKhung = soKhung;
 	}
 
-	//@khacA
+//@khacA
 	// ma hoa mot khung thanh goi tin chi chua cac o thay doi
 	byte[] maHoaKhacBiet(BufferedImage img) throws IOException {
 		int w = img.getWidth(), h = img.getHeight();
@@ -65,7 +65,7 @@ class XulyNen extends Thread {
 				if (a[y * w + x] != b[y * w + x]) return true;
 		return false;
 	}
-	//@khacB
+//@khacB
 
 	public void run() {
 		try (soc) {

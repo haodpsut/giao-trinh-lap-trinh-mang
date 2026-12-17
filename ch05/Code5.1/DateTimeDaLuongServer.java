@@ -18,7 +18,7 @@ public class DateTimeDaLuongServer {
 		int soLuong = args.length > 2 ? Integer.parseInt(args[2]) : 0;
 		ExecutorService be = soLuong > 0
 				? Executors.newFixedThreadPool(soLuong) : null;
-		//@dlA
+//@dlA
 		try (ServerSocket server = new ServerSocket(port)) {
 			while (true) {
 				Socket soc = server.accept();       // luong chinh chi accept
@@ -35,6 +35,6 @@ public class DateTimeDaLuongServer {
 		} catch (IOException e) {
 			System.err.println("Khong mo duoc cong " + port + ": " + e);
 		}
-		//@dlB
+//@dlB
 	}
 }

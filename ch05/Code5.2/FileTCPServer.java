@@ -17,7 +17,7 @@ public class FileTCPServer {
 	public static void main(String[] args) {
 		int port = args.length > 0 ? Integer.parseInt(args[0]) : 5000;
 		if (args.length > 1) tepGui = args[1];
-		//@svA
+//@svA
 		try {
 			ServerSocket server = new ServerSocket(port);
 			while(true) {
@@ -28,12 +28,12 @@ public class FileTCPServer {
 
 		}catch(Exception e) {
 		}
-		//@svB
+//@svB
 	}
 }
 
 class XulyFile extends Thread{
-	//@xlA
+//@xlA
 	Socket soc;
 	Vector<Integer> data = null;
 	public XulyFile(Socket soc) {
@@ -68,5 +68,5 @@ class XulyFile extends Thread{
 
 		}
 	}
-	//@xlB
+//@xlB
 }

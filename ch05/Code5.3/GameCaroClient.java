@@ -100,7 +100,7 @@ public class GameCaroClient extends JFrame implements MouseListener, Runnable {
 
 	}
 
-	//@runA
+//@runA
 	public void run() {
 		while (true) {
 			try {
@@ -114,7 +114,7 @@ public class GameCaroClient extends JFrame implements MouseListener, Runnable {
 			}
 		}
 	}
-	//@runB
+//@runB
 
 	@Override
 	public void mousePressed(MouseEvent e) {

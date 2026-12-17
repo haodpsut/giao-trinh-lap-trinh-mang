@@ -11,7 +11,7 @@ import java.sql.SQLException;
  * doi bang caiDat(...) (vd tu doi so dong lenh, hoac tu web.xml o Chuong 7).
  */
 public class KetNoiCSDL {
-	//@ketnoiA
+//@ketnoiA
 	// Connector/J 8: lop Driver la com.mysql.cj.jdbc.Driver (ban 5.1 cua
 	// slide: com.mysql.jdbc.Driver). JDBC 4 tu nap Driver co trong classpath.
 	static final String DRIVER = "com.mysql.cj.jdbc.Driver";
@@ -28,7 +28,7 @@ public class KetNoiCSDL {
 	public static Connection getConnection() throws SQLException {
 		return DriverManager.getConnection(url, user, pass);
 	}
-	//@ketnoiB
+//@ketnoiB
 
 	public static String getUrl() {
 		return url;

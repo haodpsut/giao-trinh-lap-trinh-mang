@@ -205,7 +205,7 @@ public class SoSanhUdpTcp {
 		}
 		so.append("\\newcommand{\\ssLan}{\\num{" + LAN + "}}%\n");
 		so.append("\\newcommand{\\ssTongMB}{\\num{" + (TONG >> 20) + "}}%\n");
-		so.append("\\newcommand{\\ssMay}{" + System.getProperty("os.name") + " "
+		so.append("\\newcommand{\\ssMay}{" + System.getProperty("os.name").replace("Mac OS X", "macOS") + " "
 				+ System.getProperty("os.version") + ", " + System.getProperty("os.arch")
 				+ ", JDK " + System.getProperty("java.version") + "}%\n");
 

@@ -12,7 +12,7 @@ import java.net.URL;
 // Chạy: java URLConnection.MultiThreadDownload <URL> <tệp ra> [n]
 public class MultiThreadDownload {
 
-	//@daiA
+//@daiA
 	// Hỏi kích thước tệp bằng yêu cầu HEAD (không tải thân)
 	static long kichThuoc(URL url) throws IOException {
 		HttpURLConnection c = (HttpURLConnection) url.openConnection();
@@ -41,9 +41,9 @@ public class MultiThreadDownload {
 			}
 		}
 	}
-	//@daiB
+//@daiB
 
-	//@chiaA
+//@chiaA
 	public static void tai(String dc, String tep, int n) throws Exception {
 		URL url = new URL(dc);
 		long L = kichThuoc(url);
@@ -72,7 +72,7 @@ public class MultiThreadDownload {
 		}
 		if (loi[0] != null) throw loi[0];
 	}
-	//@chiaB
+//@chiaB
 
 	public static void main(String[] args) throws Exception {
 		int n = args.length > 2 ? Integer.parseInt(args[2]) : 4;

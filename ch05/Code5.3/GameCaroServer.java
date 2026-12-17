@@ -56,7 +56,7 @@ class XulyCaro extends Thread{
 			
 		}
 	}
-	//@runA
+//@runA
 	public void run() {
 		try {
 			for (Point p: GameCaroServer.dadanh) {
@@ -112,5 +112,5 @@ class XulyCaro extends Thread{
 			}
 		}
 	}
-	//@runB
+//@runB
 }

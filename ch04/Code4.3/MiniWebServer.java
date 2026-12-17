@@ -124,14 +124,14 @@ public class MiniWebServer {
 					html("<h1>400: sai dòng yêu cầu</h1>\n"), "", true);
 			return;
 		}
-		//@hostA
+//@hostA
 		if (p[2].equals("HTTP/1.1") && !h.containsKey("host")) {
 			// RFC 9112: yêu cầu HTTP/1.1 thiếu Host phải bị từ chối 400
 			gui(out, "400 Bad Request", kieuHtml,
 					html("<h1>400: thiếu tiêu đề Host</h1>\n"), "", true);
 			return;
 		}
-		//@hostB
+//@hostB
 		boolean coThan = !p[0].equals("HEAD");
 		String path = p[1];
 		String host = h.getOrDefault("host", "localhost");

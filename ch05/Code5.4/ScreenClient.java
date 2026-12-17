@@ -43,7 +43,7 @@ public class ScreenClient extends JFrame {
 		this.setVisible(true);
 	}
 
-	//@paintA
+//@paintA
 	public void paint(Graphics g) {
 		try {
 			int a = bfis.read();
@@ -68,5 +68,5 @@ public class ScreenClient extends JFrame {
 		} catch (Exception e) {
 		}
 	}
-	//@paintB
+//@paintB
 }

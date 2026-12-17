@@ -37,7 +37,7 @@ public class ScreenClientBangThong extends JFrame implements Runnable {
 		this.setVisible(true);
 	}
 
-	//@nhanA
+//@nhanA
 	static byte[] nhanKhung(DataInputStream dis, DataOutputStream dos)
 			throws IOException {
 		int len = dis.readInt();                // 4 byte do dai
@@ -66,5 +66,5 @@ public class ScreenClientBangThong extends JFrame implements Runnable {
 			g.drawImage(a, off, off, getWidth() - 2 * off,
 					getHeight() - 2 * off, null);
 	}
-	//@nhanB
+//@nhanB
 }

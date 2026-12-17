@@ -11,7 +11,7 @@ import java.util.Date;
 public class DateTimeTCPServer {
 
 	public static void main(String[] args) {
-		//@svA
+//@svA
 		int port = args.length > 0 ? Integer.parseInt(args[0]) : 5000;
 		try {
 			String mypcname = InetAddress.getLocalHost().getHostName();
@@ -30,7 +30,7 @@ public class DateTimeTCPServer {
 
 		}catch(Exception e) {
 		}
-		//@svB
+//@svB
 	}
 
 }
