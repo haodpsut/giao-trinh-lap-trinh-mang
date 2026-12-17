@@ -10,7 +10,7 @@ import java.util.Collections;
 // Code 4.2: tên máy, IP của localhost và MỌI địa chỉ IP
 // của máy, duyệt qua từng giao diện mạng (NetworkInterface).
 // Chạy: java Buoi03.GetLocalIPAddresses [--an]
-//   --an: thay địa chỉ bằng dấu * (dùng khi chụp màn hình nộp bài)
+//   --an: ẩn tên máy, thay địa chỉ bằng dấu * (khi chụp màn hình nộp bài)
 public class GetLocalIPAddresses {
 
 	//@loaiA
@@ -35,7 +35,8 @@ public class GetLocalIPAddresses {
 		// B. IP của localhost: tên máy và một địa chỉ "đại diện"
 		try {
 			InetAddress myHost = InetAddress.getLocalHost();
-			System.out.println("Tên máy: " + myHost.getHostName());
+			System.out.println("Tên máy: "
+					+ (an ? "(đã ẩn)" : myHost.getHostName()));
 			System.out.println("getLocalHost(): " + in(myHost, an)
 					+ " [" + loai(myHost) + "]");
 		} catch (UnknownHostException ex) {
