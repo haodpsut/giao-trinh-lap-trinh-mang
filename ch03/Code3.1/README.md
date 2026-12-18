@@ -50,7 +50,7 @@ java -cp out GiaoTiep2TienTrinh.HaiTienTrinh 3
 | Đối số `con` của `HaiTienTrinh` | | chỉ dùng nội bộ: tiến trình cha tự khởi động tiến trình con với đối số này, không gõ tay |
 
 ## Kết quả mong đợi
-`MainProgram` (theo sách): hai cửa sổ "Tien Trinh 1" và "Tien Trinh 2"; bấm `Send` thì nhãn của cửa sổ 2 đổi thành chuỗi vừa gửi. Công cụ quản lý tiến trình (`jps`, Activity Monitor, Task Manager) chỉ thấy **một** tiến trình Java; đóng một cửa sổ thì cả hai biến mất.
+`MainProgram` (theo sách): hai cửa sổ "Tien Trinh 1" và "Tien Trinh 2"; bấm `Send` thì nhãn của cửa sổ 2 đổi thành chuỗi vừa gửi. Công cụ quản lý tiến trình (`jps`, Activity Monitor, Task Manager) chỉ thấy **một** tiến trình Java (`jps` liệt kê thêm chính nó); đóng một cửa sổ thì cả hai biến mất.
 
 Đầu ra thật của `PipeDo` (PID và số ngoại lệ khác nhau mỗi lần chạy):
 ```
@@ -77,4 +77,4 @@ kiem hai tien trinh, hai PID, 3 tin: DAT
 - `P2.run()` gọi `l.setText(...)` ngoài luồng giao diện (EDT); bản sửa `P2Sua` dùng `SwingUtilities.invokeLater`.
 - `P2` có `catch` rỗng trong `while (true)`: khi luồng ghi đã kết thúc, vòng lặp nuốt hàng chục nghìn ngoại lệ `Write end dead` mỗi 100 ms và chiếm trọn một lõi CPU; `P2Sua` thoát sau lỗi đầu tiên.
 - Ống có sức chứa 1024 byte: P2 chưa đọc thì P1 ghi tới tin thứ 73 rồi bị chặn. Trong code mẫu P1 ghi trên EDT nên cửa sổ sẽ đứng hình (điều khiển luồng, giống cửa sổ nhận của TCP).
-- `HaiTienTrinh`: bỏ dòng `dos.flush()` thì hai tiến trình chờ nhau mãi (thực nghiệm mục 3.7).
+- `HaiTienTrinh`: bỏ dòng `dos.flush()` ở tiến trình cha thì hai tiến trình chờ nhau mãi (thực nghiệm mục 3.7).
