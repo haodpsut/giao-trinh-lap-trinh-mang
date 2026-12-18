@@ -2,7 +2,7 @@ package model.Beans;
 
 /**
  * CODE (Code 3.2): mot hang cua bang Students (slide tr.176).
- * Viet theo kieu lop Info cua Code 7.3 (truong rieng, getter/setter) de
+ * Viet theo kieu lop Info cua Code 7.5 (truong rieng, getter/setter) de
  * Chuong 7 dung lai trong mo hinh MVC.
  */
 public class Student {

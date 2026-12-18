@@ -15,7 +15,7 @@ import model.Beans.Student;
  * tap 1 va bai tap 2 cua slide tr.176-186. Moi cau lenh dung
  * PreparedStatement (khong noi chuoi), moi tai nguyen dong bang
  * try-with-resources. getStudentList(key) co cung dang voi
- * SearchDAO.getInfoList(key) cua Code 7.3 de Chuong 7 thay phan "Hard code".
+ * SearchDAO.getInfoList(key) cua Code 7.5 de Chuong 7 thay phan "Hard code".
  */
 public class StudentDAO {
 	public static final String SQL_TIM = "SELECT ID, Name, Math, Phys, Chem,"
@@ -40,7 +40,7 @@ public class StudentDAO {
 	}
 
 //@timA
-	// cung dang voi SearchDAO.getInfoList(key) cua Code 7.3
+	// cung dang voi SearchDAO.getInfoList(key) cua Code 7.5
 	public static List<Student> getStudentList(String key) throws SQLException {
 		List<Student> ds = new ArrayList<Student>();
 		try (Connection conn = KetNoiCSDL.getConnection();
