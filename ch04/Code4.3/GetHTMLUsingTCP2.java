@@ -45,7 +45,7 @@ public class GetHTMLUsingTCP2 {
 //@guiA
 	public static String layHTML(String host, int port, String path)
 			throws IOException {
-		for (int lan = 0; lan < 5; lan++) { // tối đa 5 lần chuyển hướng
+		for (int lan = 0; lan < 5; lan++) { // tối đa 4 lần chuyển hướng
 			try (Socket s = new Socket()) {
 				s.connect(new InetSocketAddress(host, port), 5000);
 				s.setSoTimeout(10000); // không chờ mãi nếu server im
@@ -98,7 +98,7 @@ public class GetHTMLUsingTCP2 {
 //@docB
 			}
 		}
-		throw new IOException("chuyển hướng quá 5 lần");
+		throw new IOException("chuyển hướng quá 4 lần");
 	}
 
 	// "text/html; charset=utf-8" -> UTF-8; không ghi thì mặc định UTF-8

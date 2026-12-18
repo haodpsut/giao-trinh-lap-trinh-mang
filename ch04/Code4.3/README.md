@@ -56,7 +56,7 @@ Nếu server báo `java.net.BindException: Address already in use` thì cổng 8
 | Thời gian giữ kết nối keep-alive của server | 1500 ms | biến `KEEP_MS` trong `MiniWebServer.java` |
 | Host, cổng, tài nguyên (`GetHTMLUsingTCP`, `GetHTMLUsingTCP2`) | `vnexpress.net`, `80`, `/` | đối số 1, 2, 3 |
 | URL (`GetHTMLUsingURLConnection`) | `https://vnexpress.net` | đối số đầu tiên |
-| Thời gian chờ của bản sửa | nối 5000 ms, đọc 10000 ms, tối đa 5 lần chuyển hướng | trong `layHTML` của `GetHTMLUsingTCP2.java` |
+| Thời gian chờ của bản sửa | nối 5000 ms, đọc 10000 ms, tối đa 4 lần chuyển hướng | trong `layHTML` của `GetHTMLUsingTCP2.java` |
 
 Các đường dẫn của `MiniWebServer`:
 
